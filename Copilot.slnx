@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Copilot.Agents/Copilot.Agents.csproj" />
+    <Project Path="src/Copilot.Api/Copilot.Api.csproj" />
+    <Project Path="src/Copilot.Data/Copilot.Data.csproj" />
+    <Project Path="src/Copilot.Guardrails/Copilot.Guardrails.csproj" />
+    <Project Path="src/Copilot.Observability/Copilot.Observability.csproj" />
+    <Project Path="src/Copilot.Rag/Copilot.Rag.csproj" />
+    <Project Path="src/Copilot.Tools/Copilot.Tools.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Copilot.Evals/Copilot.Evals.csproj" />
+    <Project Path="tests/Copilot.UnitTests/Copilot.UnitTests.csproj" />
+  </Folder>
+</Solution>
